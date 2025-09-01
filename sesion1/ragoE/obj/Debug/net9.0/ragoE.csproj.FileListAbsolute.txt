@@ -1,0 +1,14 @@
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\obj\Debug\net9.0\ragoE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\obj\Debug\net9.0\ragoE.AssemblyInfoInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\obj\Debug\net9.0\ragoE.AssemblyInfo.cs
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\obj\Debug\net9.0\ragoE.csproj.CoreCompileInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\bin\Debug\net9.0\ragoE.exe
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\bin\Debug\net9.0\ragoE.deps.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\bin\Debug\net9.0\ragoE.runtimeconfig.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\bin\Debug\net9.0\ragoE.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\bin\Debug\net9.0\ragoE.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\obj\Debug\net9.0\ragoE.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\obj\Debug\net9.0\refint\ragoE.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\obj\Debug\net9.0\ragoE.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\obj\Debug\net9.0\ragoE.genruntimeconfig.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\ragoE\obj\Debug\net9.0\ref\ragoE.dll

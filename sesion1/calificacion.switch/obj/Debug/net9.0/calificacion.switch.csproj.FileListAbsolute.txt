@@ -1,0 +1,14 @@
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\obj\Debug\net9.0\calificacion.switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\obj\Debug\net9.0\calificacion.switch.AssemblyInfoInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\obj\Debug\net9.0\calificacion.switch.AssemblyInfo.cs
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\obj\Debug\net9.0\calificacion.switch.csproj.CoreCompileInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\bin\Debug\net9.0\calificacion.switch.exe
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\bin\Debug\net9.0\calificacion.switch.deps.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\bin\Debug\net9.0\calificacion.switch.runtimeconfig.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\bin\Debug\net9.0\calificacion.switch.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\bin\Debug\net9.0\calificacion.switch.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\obj\Debug\net9.0\calificacion.switch.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\obj\Debug\net9.0\refint\calificacion.switch.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\obj\Debug\net9.0\calificacion.switch.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\obj\Debug\net9.0\calificacion.switch.genruntimeconfig.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion.switch\obj\Debug\net9.0\ref\calificacion.switch.dll

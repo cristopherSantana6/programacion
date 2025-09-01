@@ -1,0 +1,14 @@
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\bin\Debug\net9.0\clase2.exe
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\bin\Debug\net9.0\clase2.deps.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\bin\Debug\net9.0\clase2.runtimeconfig.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\bin\Debug\net9.0\clase2.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\bin\Debug\net9.0\clase2.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\obj\Debug\net9.0\clase2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\obj\Debug\net9.0\clase2.AssemblyInfoInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\obj\Debug\net9.0\clase2.AssemblyInfo.cs
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\obj\Debug\net9.0\clase2.csproj.CoreCompileInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\obj\Debug\net9.0\clase2.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\obj\Debug\net9.0\refint\clase2.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\obj\Debug\net9.0\clase2.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\obj\Debug\net9.0\clase2.genruntimeconfig.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\clase2\obj\Debug\net9.0\ref\clase2.dll

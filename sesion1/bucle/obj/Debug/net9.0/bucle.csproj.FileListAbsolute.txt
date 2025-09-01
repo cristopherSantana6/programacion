@@ -1,0 +1,14 @@
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\bin\Debug\net9.0\bucle.exe
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\bin\Debug\net9.0\bucle.deps.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\bin\Debug\net9.0\bucle.runtimeconfig.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\bin\Debug\net9.0\bucle.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\bin\Debug\net9.0\bucle.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\obj\Debug\net9.0\bucle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\obj\Debug\net9.0\bucle.AssemblyInfoInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\obj\Debug\net9.0\bucle.AssemblyInfo.cs
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\obj\Debug\net9.0\bucle.csproj.CoreCompileInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\obj\Debug\net9.0\bucle.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\obj\Debug\net9.0\refint\bucle.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\obj\Debug\net9.0\bucle.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\obj\Debug\net9.0\bucle.genruntimeconfig.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\bucle\obj\Debug\net9.0\ref\bucle.dll

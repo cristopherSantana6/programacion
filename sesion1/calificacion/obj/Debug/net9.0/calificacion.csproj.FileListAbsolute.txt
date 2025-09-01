@@ -1,0 +1,14 @@
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\bin\Debug\net9.0\calificacion.exe
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\bin\Debug\net9.0\calificacion.deps.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\bin\Debug\net9.0\calificacion.runtimeconfig.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\bin\Debug\net9.0\calificacion.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\bin\Debug\net9.0\calificacion.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\obj\Debug\net9.0\calificacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\obj\Debug\net9.0\calificacion.AssemblyInfoInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\obj\Debug\net9.0\calificacion.AssemblyInfo.cs
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\obj\Debug\net9.0\calificacion.csproj.CoreCompileInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\obj\Debug\net9.0\calificacion.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\obj\Debug\net9.0\refint\calificacion.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\obj\Debug\net9.0\calificacion.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\obj\Debug\net9.0\calificacion.genruntimeconfig.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\calificacion\obj\Debug\net9.0\ref\calificacion.dll

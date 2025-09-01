@@ -1,0 +1,14 @@
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\bin\Debug\net9.0\vocales.exe
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\bin\Debug\net9.0\vocales.deps.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\bin\Debug\net9.0\vocales.runtimeconfig.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\bin\Debug\net9.0\vocales.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\bin\Debug\net9.0\vocales.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\obj\Debug\net9.0\vocales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\obj\Debug\net9.0\vocales.AssemblyInfoInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\obj\Debug\net9.0\vocales.AssemblyInfo.cs
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\obj\Debug\net9.0\vocales.csproj.CoreCompileInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\obj\Debug\net9.0\vocales.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\obj\Debug\net9.0\refint\vocales.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\obj\Debug\net9.0\vocales.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\obj\Debug\net9.0\vocales.genruntimeconfig.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\vocales\obj\Debug\net9.0\ref\vocales.dll

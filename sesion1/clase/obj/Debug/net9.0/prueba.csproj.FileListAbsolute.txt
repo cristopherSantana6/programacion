@@ -1,0 +1,14 @@
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\bin\Debug\net9.0\prueba.exe
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\bin\Debug\net9.0\prueba.deps.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\bin\Debug\net9.0\prueba.runtimeconfig.json
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\bin\Debug\net9.0\prueba.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\bin\Debug\net9.0\prueba.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\obj\Debug\net9.0\prueba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\obj\Debug\net9.0\prueba.AssemblyInfoInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\obj\Debug\net9.0\prueba.AssemblyInfo.cs
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\obj\Debug\net9.0\prueba.csproj.CoreCompileInputs.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\obj\Debug\net9.0\prueba.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\obj\Debug\net9.0\refint\prueba.dll
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\obj\Debug\net9.0\prueba.pdb
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\obj\Debug\net9.0\prueba.genruntimeconfig.cache
+C:\Users\crist\OneDrive\Desktop\programacion estructurada\sesion1\prueba\obj\Debug\net9.0\ref\prueba.dll
